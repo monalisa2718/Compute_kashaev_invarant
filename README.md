@@ -1,5 +1,5 @@
 # Compute_kashaev_invarant
-This is a C++ program to compute Kashaev's  invariant for four-dimensional closed oriented manifold. To execute this program, you need to install Regina and FLINT package.
+This is a C++ program to compute Kashaev's  invariant for four-dimensional closed oriented manifold. To execute this program, you need to install Regina, FLINT and Eigen package.
 # What does this program do?
 This program enumerates all permitted colorings by \(mathbb{Z}/N\mathbb{Z}\) by the following procedures.
 1. Let `Triangulation<4> T` be a triangulation of 4-manifold to compute. This program change the local ordering of each 4-simplex's vertices so that the gluing maps preserve the induced vertex orderings.
